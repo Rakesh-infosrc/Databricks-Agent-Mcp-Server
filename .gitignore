@@ -1,0 +1,22 @@
+# Environment variables (contains secrets!)
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env_folder/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
